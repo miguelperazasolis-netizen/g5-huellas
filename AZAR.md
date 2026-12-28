@@ -39,3 +39,8 @@ Código de referencia, SHA-256:
 a3724833bb70b22607e2610a0b3b65c993b23ec775ea2637631d06d4c79891c7
 
 Este registro no contiene recomendaciones de inversión.
+
+Se agrega una segunda lectura en la sesión 250 posterior a la primera
+compra, con los mismos límites. La lectura de la sesión 60 no cambia.
+Con 60 sesiones, un resultado de 500 a 949 es lo más probable aunque
+exista una ventaja moderada.
